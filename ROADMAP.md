@@ -6,7 +6,7 @@ Målet er å lansere en liten, profesjonell portefølje og bygge videre på den 
 
 Gjennomgang av `main` på commit `210079f`: Next.js App Router, TypeScript, React, Tailwind og Framer Motion. Det finnes forside, om-side, portefølje, blogg, kontakt og en felles navigasjon. Dagens kode har neonfarger, Inter og norsk innhold uten et fullstendig språk- eller temasystem. Ingen appkode er endret i dokumentasjons-PR-en.
 
-Før lansering bør eksisterende biografiske påstander gjennomgås med Amund, plassholder-e-post og manglende CV-lenke fjernes eller erstattes, dokumentets språk korrigeres, og GitHub-listingen få robust feilhåndtering eller erstattes av kuraterte prosjekter. Tailwind 4-oppsettet og den sporende, men ignorerte npm-lockfilen bør gjennomgås separat.
+Før lansering bør eksisterende biografiske påstander gjennomgås med Amund, plassholder-e-post og manglende CV-lenke fjernes eller erstattes, dokumentets språk korrigeres, og GitHub-listingen få robust feilhåndtering eller erstattes av kuraterte prosjekter. Tailwind 4-oppsettet og den sporede, men ignorerte npm-lockfilen bør gjennomgås separat.
 
 ## v0.1 — Fundament
 
@@ -45,6 +45,8 @@ Før lansering bør eksisterende biografiske påstander gjennomgås med Amund, p
 
 - [ ] Publiser nye prosjektbeskrivelser når de har reelt innhold og kan deles trygt.
 - [ ] Mulige læringsprosjekter (ikke gjennomførte meritter): isolert homelab, Linux-administrasjon, nettverksgrunnlag, backup og gjenoppretting, sikkerhetsovervåking og automatisering.
+- [ ] Start med et lite fysisk homelab basert på Raspberry Pi og gjenbruk av stasjonær maskinvare: kartlegg maskiner, lagring og strømbehov; installer et egnet Linux-system; dokumenter trygg lokal tilgang, oppdateringer og backup. Utvid først når det er behov for mer kapasitet.
+- [ ] Vurder senere virtualisering på en egnet stasjonær PC, selvhosting av tjenester og overvåking av systemstatus. Hold øvingsmiljøer isolert og ikke eksponer tjenester på internett før tilgang, oppdateringer og sikkerhet er gjennomgått.
 - [ ] Bruk prosjektmal: mål, utgangspunkt, fremgangsmåte, teknologier, resultat, lærdom, status og kilde/dokumentasjon. Oppgi hva AI bidro med når det er relevant.
 - [ ] Fjern nøkler, personopplysninger, sensitive logger og detaljer om private systemer. Del kun øvingsmateriale som det er tillatt å publisere.
 
